@@ -30,6 +30,11 @@
     cursor: pointer;
 }
 
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
 .section-heading {
     max-width: 827px;
     text-align: center;
@@ -130,10 +135,11 @@ nav .menu a {
 }
 
 #banner .banner-image img {
-    max-width: 585px;
+    width: 500px;
+    height: 600px;
+    object-fit: contain;
     vertical-align: middle;
 }
-
 
 #about,
 #skills,
@@ -172,7 +178,7 @@ nav .menu a {
     width: 71%;
     max-width: 1140px;
     margin: 0 auto;
-    s
+    
 }
 
 #skills .skills-container .skill-box {
@@ -293,4 +299,101 @@ footer .footer-container {
 }
 
 
+.hide {
+    display: none !important;
+}
+
+
+
+@media  screen and (max-width: 576px) {
+    .container {
+        width: 95%;
+    }
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .btn-group {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 20px;
+    }
+    nav .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    header {
+        background: url(../images/header_bg.png), #FFF8F3;
+        background-position: bottom right;
+        background-repeat: no-repeat;
+    }
+
+    #banner {
+        margin: 20px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    #banner .banner-image img {
+        width: 100%;
+    }
+    #banner .banner-content h1 {
+        font-size: 44px;
+    }
+
+    #about,
+    #skills,
+    #resume {
+        padding-top: 60px;
+    }
+
+    #about .about-container {
+        padding: 20px;
+    }
+
+    #about .about-container .about-info{
+        gap: 40px;
+    }
+
+    #skills .skills-container .skill-box,
+    #about .about-container .about-info,
+    footer .footer-container,
+    #resume .resume-container,
+    nav,
+    #banner {
+        flex-direction: column;
+    }
+
+    .skill-box .skill-card {
+        max-width: 100%;
+    }
+
+    #resume .resume-container {
+        margin-top: 60px;
+        }
+        .resume-card {
+            margin-right: 10px;
+        }
+
+    .footer-container form input[type="text"],
+    .footer-container form textarea {
+        width: 100%;
+    }
+}
+
+
+/* device specific media query */
+@media screen and (min-width: 576px) and (max-width:992px){
+    
+    #skills .skills-container .skill-box,
+    #about .about-container .about-info,
+    footer .footer-container,
+    #resume .resume-container,
+    nav,
+    #banner {
+        flex-direction: column;
+    }
+}
 
